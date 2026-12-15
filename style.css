@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+header{
+    background-color: #202b60;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+   
+#home {
+  background: linear-gradient(135deg,#202b60, #7045a5);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+
+    h2{
+        font-size: 36px;
+        margin-bottom: 15px;
+    }
+
+    p{
+        margin-bottom: 25px;
+    }
+
+    button{
+        background-color: #ffffff;
+        color: #202b60;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    button:hover{
+        background-color: #e1d8ff;
+        transform: translateY(-2px);
+    }
+}   
+
+#events{
+    text-align: center;
+    padding: 50px 20px;
+}
+
+footer{
+    background-color: #202b60;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+.card{
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0, 0.1);
+    text-align: left;
+    transition: 0.3s;
+
+    card:hover{
+        transform: translateY(-5px);
+    }
+    
+    h3{
+        color: #202b60;
+        margin-bottom: 15px;
+    }
+
+    p{
+        margin-bottom: 10px;
+        color: #555;
+    }
+
+    button{
+        background-color: #202b60;
+        color: white;
+        margin-top: 10px;
+    }
+
+    button:hover{
+        background-color: #7045a5;
+    }
+}
+@media(max-width:480px){
+    .container{
+        grid-template-columns: 1fr;
+    }
+}
+.filters{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+
+    .filters-btn{
+        background-color: white;
+        color: #202b60;
+        border: 1px solid #202b60;
+        padding: 10px 20px;
+        border-radius: 25px;
+        cursor: pointer;
+    }
+    .filters-btn.active{
+        background-color: #202b60;
+        color: white;
+    }
+    .filters-btn :hover{
+        background-color: #7045a5;
+        color: white;
+    }
+}
+#registration{
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0, 0.1);
+
+    h2{
+        text-align: center;
+        color: #202b60;
+    }
+    label{
+        display: block;
+        margin-top: 15px;
+    }
+    input{
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    button{
+        margin-top: 25px;
+        width: 100%;
+    }
+}        

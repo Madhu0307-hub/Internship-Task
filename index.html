@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>EventHub</h1>
+        <p>Event Registration & Management </p>
+    </header>
+    <main>
+        <section id="home">
+            <h2>Welcome to EventHub</h2>
+            <p>Discover and register for events. </p>
+            <button>Explore Events</button>
+        </section>
+        <section id="events">
+            <h2>Upcoming Events</h2>
+            <div class="filters">
+                <button class="filters-btn active" data-category="All">All Events</button>
+                <button class="filters-btn" data-category="Technical">Technical</button>
+                <button class="filters-btn" data-category="Workshop">Workshops</button>
+                <button class="filters-btn" data-category="Cultural">Cultural</button>
+                <button class="filters-btn" data-category="Sports">Sports</button>
+            </div>
+            <div id="eventContainer"
+                class="container">
+
+            </div>
+        </section>
+        <section id="registration">
+            <h2>Event Registration</h2>
+            <p id="selectedEvent">Please select an event</p>
+            <form id="registerform">
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+                <label>Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                <label>Department</label>
+                <input type="text" id="department" placeholder="Enter your department"required>
+                <label>Number of Seats</label>
+                <input type="number" id="Seats" min="1" value="1"required>
+                <button type="submit">Submit Registration</button>
+            </form>
+            <div id="registrationSummary"></div>
+            <div id="saved"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;2026 EventsHub. All Rights Reserved.</p>
+    </footer>
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
